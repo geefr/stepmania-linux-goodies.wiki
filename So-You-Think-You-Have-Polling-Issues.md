@@ -42,7 +42,7 @@ TODO
 TODO: instructions for use of evhz
 TODO: modified/patched version of evhz as the stock version is aimed at mice only
 
-# Linux USB Polling (Stepmania)
+# Linux USB Polling (Stepmania)- WARNING: OUTDATED INFORMATION
 There are some additional issues within stepmania itself at the time of writing.
 These may not be very obvious at all but essentially make stepmania act on a per-frame timing system (Old DDR) vs actual input timestamps (New DDR, ITG/PIU).
 If you have the following setup then this section is for you:
