@@ -39,8 +39,8 @@ This bit is fairly easy, you'll just need admin access to the machine to do so. 
 TODO
 
 ## Verifying polling rate of a device
-TODO: instructions for use of evhz
-TODO: modified/patched version of evhz as the stock version is aimed at mice only
+Verifying your polling rate through gameplay is tricky, even if your FA is good
+Instead it's best to use the [EVHZ](evhz-usage) utility.
 
 # Linux USB Polling (Stepmania)
 If you have the following setup then this section is for you:
