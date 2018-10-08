@@ -14,10 +14,19 @@ Just like on Windows Linux also generally has a USB polling rate of 125Hz. This 
 ## Polling for mice and joysticks
 As of Linux Kernel 4.2?(Pretty sure it's 4.2) there are built-in kernel parameters to control polling of HID devices.
 If you're using mouse or joystick based input hardware then you don't need to patch your kernel (You might still want to if you opt for the 'force' kernel to avoid dealing with boot parameters)
-* mousepoll - Sets polling interval for all mice
-* jspoll - Sets polling interval for all joysticks
+And in very recent kernels (I'm using 4.18) there's also a paramter for keyboards, which renders all the custom kernels/etc here moot.
+* usbhid.mousepoll - Sets polling interval for all mice
+* usbhid.jspoll - Sets polling interval for all joysticks
+* usbhid.kbpoll - Sets polling interval for all keyboards
 
-## Polling for keyboards
+## Setting Kernel parameters
+TODO - Just google for this, it's not that complicated
+
+## Verifying polling rate of a device
+Verifying your polling rate through gameplay is tricky, even if your FA is good
+Instead it's best to use the [EVHZ](evhz-usage) utility.
+
+## Polling for keyboards - Section moot if usbhid.kbpoll available
 At the time of writing there is no parameter to control the polling rate for keyboards
 In order to change this this the Kernel must be rebuilt (And this is not a trivial task).
 On the release section of this archive you can find some prebuilt kernels, which should work for any Debian based system (Debian, Ubuntu, Mint, etc)
@@ -26,7 +35,7 @@ On the release section of this archive you can find some prebuilt kernels, which
 
 These releases also have some configuration changes such as making the entire kernel 'tick' at 1000Hz
 
-## Installing a patched Kernel
+## Installing a patched Kernel - Section moot if usbhid.kbpoll available
 This bit is fairly easy, you'll just need admin access to the machine to do so. Read the release info carefully incase there's anything special to do
 * Download the release
 * Extract it
@@ -35,14 +44,7 @@ This bit is fairly easy, you'll just need admin access to the machine to do so. 
   * linux-firmware-xxxxx.deb
 * The other files may be useful if you know what they do
 
-## Setting Kernel parameters
-TODO
-
-## Verifying polling rate of a device
-Verifying your polling rate through gameplay is tricky, even if your FA is good
-Instead it's best to use the [EVHZ](evhz-usage) utility.
-
-# Linux USB Polling (Stepmania)
+# Linux USB Polling (Stepmania) - Section moot after 20180610
 If you have the following setup then this section is for you:
 * Linux (Any kernel/distro)
 * Keyboard based input
