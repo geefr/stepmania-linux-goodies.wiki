@@ -1,5 +1,6 @@
 ## EVHZ Usage
 EVHZ is a utility written by Ian Kelling for verifying the polling rate of mice. With a few minor changes we can use the same tool for other input devices.
+
 * Project URL: https://gitlab.com/iankelling/evhz
 
 ## Verifying the polling rate of any device
@@ -21,8 +22,9 @@ sed -i 's/event.type == EV_REL || event.type == EV_ABS/1/g' evhz.c
 ```
 
 Now you just need to trigger 2 input events within 1ms of each other
+
 * Start spamming your input
 * Jumps work well, as you just need 2 inputs very close together
-* If you see a line ending in 'Latest  1000Hz, Average   241Hz' then congratulations! you don't have any polling issues with the input itself.
+* If you see a line ending in 'Latest  1000Hz, Average   241Hz' then congratulations! you don't have any polling issues with the input itself. You can move on to testing within Stepmania.
 * TODO: Would be nice if people didn't need to spam the input to verify this stuff
 
