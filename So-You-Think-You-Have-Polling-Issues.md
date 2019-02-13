@@ -2,6 +2,13 @@
 This repository isn't for you. To a certain extent you actually have less problems but they may be harder to debug ;)
 Head over to [HackMyCab](http://www.hackmycab.com/?portfolio=usb-polling)
 
+# GHETT.io or BARR.io Users
+This repository mostly isn't for you.
+These devices don't need any help to poll accurately, and increasing your polling rate can cause issues with these.
+
+If you are using these on Linux I'd love to see your [EVHZ](evhz-usage) output/know why these work out of the box :)
+
+
 # Introduction/identification of issues
 Polling issues are most obvious in 2 situations
 1. You're an awesome player and suddenly can't get a quad
