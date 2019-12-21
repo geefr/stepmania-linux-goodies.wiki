@@ -18,7 +18,9 @@ If you play on FA+ and disable way offs/decents (decents/greats) the resolution 
 
 ## Low polling rate
 A low polling rate will typically show on the graph as several distinct spikes, and horizontal bars on the timing graph below.
-TODO: Nice screenshot of main graph, with big/separate spikes
+
+![Low Polling Rate in Simply Love!](images/dguzek_sl_polling_graph.jpg "Low Polling Rate in Simply Love")
+
 ![Low Polling Rate in Simply Love!](images/sereni_polling_2.jpg "Low Polling Rate in Simply Love")
 
 ## Polling Limited to Framerate
