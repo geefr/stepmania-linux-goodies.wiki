@@ -4,9 +4,9 @@ Head over to [HackMyCab](http://www.hackmycab.com/?portfolio=usb-polling)
 
 # GHETT.io or BARR.io Users
 This repository mostly isn't for you.
-These devices don't need any help to poll accurately, and increasing your polling rate can cause issues with these.
 
-If you are using these on Linux I'd love to see your [EVHZ](evhz-usage) output/know why these work out of the box :)
+These devices have been specifically set up to request faster polling from the system. As long as the system respects what the devices ask for they should just work.
+A little more info is avialable under [This Issue](https://github.com/geefr/stepmania-linux-goodies/issues/5)
 
 
 # Introduction/identification of issues

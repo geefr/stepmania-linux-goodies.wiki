@@ -21,10 +21,9 @@ sed -i 's/event.type == EV_REL || event.type == EV_ABS/1/g' evhz.c
 ./run
 ```
 
-Now you just need to trigger 2 input events within 1ms of each other
+EVHZ will display a rate based on the time between 2 consecutive inputs, so in order to prove that your polling works you need to trigger 2 input events within 1ms of each other.
 
 * Start spamming your input
-* Jumps work well, as you just need 2 inputs very close together
-* If you see a line ending in 'Latest  1000Hz, Average   241Hz' then congratulations! you don't have any polling issues with the input itself. You can move on to testing within Stepmania.
-* TODO: Would be nice if people didn't need to spam the input to verify this stuff
-
+* Jumps work well, as you just need 2 inputs very close together, just jump on all the arrows repeatedly
+* If you see multiple lines printed containing the phrase 'Latest 1000hz' then congratulations! You don't have any polling issues on the device itself, move on to testing within Stepmania.
+* If you don't see 1000Hz in the output, or it seems to be capped at 125Hz, 250Hz, or 500Hz then you've got some limit on the device's polling rate.
