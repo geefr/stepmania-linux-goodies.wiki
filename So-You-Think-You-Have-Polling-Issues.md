@@ -6,7 +6,7 @@ Head over to [HackMyCab](http://www.hackmycab.com/?portfolio=usb-polling)
 This repository mostly isn't for you.
 
 These devices have been specifically set up to request faster polling from the system. As long as the system respects what the devices ask for they should just work.
-A little more info is avialable under [This Issue](https://github.com/geefr/stepmania-linux-goodies/issues/5)
+A little more info is available under [This Issue](https://github.com/geefr/stepmania-linux-goodies/issues/5)
 
 
 # Introduction/identification of issues
