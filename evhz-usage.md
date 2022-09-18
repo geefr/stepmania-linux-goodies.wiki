@@ -1,12 +1,13 @@
 ## EVHZ Usage
 EVHZ is a utility written by Ian Kelling for verifying the polling rate of mice. With a few minor changes we can use the same tool for other input devices.
 
-* Project URL: https://gitlab.com/iankelling/evhz
+* Project URL: https://git.sr.ht/~iank/evhz
+* My fork: https://github.com/geefr/evhz
 
 ## Verifying the polling rate of any device
 ```sh
 # First go grab a copy of evhz
-git clone https://gitlab.com/iankelling/evhz.git
+git clone https://github.com/geefr/evhz.git
 
 cd evhz
 
