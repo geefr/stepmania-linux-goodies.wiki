@@ -1,8 +1,17 @@
 ## EVHZ Usage
 EVHZ is a utility written by Ian Kelling for verifying the polling rate of mice. With a few minor changes we can use the same tool for other input devices.
 
-* Project URL: https://git.sr.ht/~iank/evhz
-* My fork: https://github.com/geefr/evhz
+My fork: https://github.com/geefr/evhz
+
+Original Project URL: https://git.sr.ht/~iank/evhz
+
+If you clone from the original URL, run the following
+```
+# By default evhz only handles mice-like devices, so we need to make some tweaks
+# In short we need to remove the check that event.type is EV_REL or EV_ABS
+# This little command should do this for you
+sed -i 's/event.type == EV_REL || event.type == EV_ABS/1/g' evhz.c
+```
 
 ## Verifying the polling rate of any device
 ```sh
@@ -10,12 +19,6 @@ EVHZ is a utility written by Ian Kelling for verifying the polling rate of mice.
 git clone https://github.com/geefr/evhz.git
 
 cd evhz
-
-# By default evhz only handles mice-like devices, so we need to make some tweaks
-# TODO: Add command line option to evhz for this and provide a pre-modded version
-# In short we need to remove the check that event.type is EV_REL or EV_ABS
-# This little command should do this for you
-sed -i 's/event.type == EV_REL || event.type == EV_ABS/1/g' evhz.c
 
 # Now run evhz. It should show some output any time an event happens, be it mouse movement or any button press
 # evhz needs to run as root, so this will ask you for a password when run
